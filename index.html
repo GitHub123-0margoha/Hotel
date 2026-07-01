@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+
+    <title>Hotel</title>
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <img src="assets/logo.jpeg" alt="شعار التطبيق">
+                </div>
+                
+                <nav class="nav" aria-label="القائمة الرئيسية">
+                    <ul>
+                        <li><a href="#advantages">المزايا</a></li>
+                        <li><a href="#pricing">الأسعار</a></li>
+                        <li><a href="#support">الدعم الفني</a></li>
+                        <li><a href="#about">عن التطبيق</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-login"><a href="login.html">تسجيل دخول</a></button>
+
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="فتح القائمة">
+                    <img src="assets/menu-bars.svg" alt="قائمة">
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-btn" id="close-btn" aria-label="إغلاق القائمة">x</button>
+            <div class="mobile-menu-content">
+                <nav class="mobile-nav" aria-label="القائمة الرئيسية">
+                    <ul>
+                        <li><a href="#advantages" class="nav-link">المزايا</a></li>
+                        <li><a href="#pricing" class="nav-link">الأسعار</a></li>
+                        <li><a href="#support" class="nav-link">الدعم الفني</a></li>
+                        <li><a href="#about" class="nav-link">عن التطبيق</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-login menue" id="mobileLoginBtn"><a href="https://hotel.iraqsapp.com/" target="_blank">تسجيل دخول</a></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <div class="container">
+                <div class="container-about">
+                    <div class="right">
+                        <h1>إدارة فندقك بكل سهولة مع تطبيق <span>فنادق</span></h1>
+                        <p>من حجز الغرف والحملات إلى إدارة الموظفين وصلاحيتهم
+                            ، بالإضافة إلى تقارير شاملة لدخول وخروج الزبائن، ويوفر
+                            إدارة كاملة لحسابات العملاء وتسديداتهم بكفائة عالية.
+                        </p>
+                        
+                        <button class="btn-primary"><a href="https://hotel.iraqsapp.com/home/" target="_blank" class="white">ابدأ الآن(تجربه مجانيه 7 أيام)</a></button>
+                    </div>
+                    <div class="left">
+                        <img src="assets/section_one/landing_pic.png" alt="صورة توضيحية للتطبيق">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages">
+            <div class="container">
+                <div class="advantages-container">
+
+                    <div class="top">
+                        <h1>مزايا التطبيق</h1>
+                        <p>استمتع بمجموعة من الميزات المتكاملة التي تساعدك في تحسين إدارة فندقك.</p>
+                    </div>
+
+                    <div class="bottom">
+                            <div class="card">
+                                <img src="assets/section_two/feature1.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة الحجوزات والدفع</h5>
+                                    <p>إدارة حجوزات الغرف بمرونة واحترافية، مع متابعة
+                                        حالة الدفع بشكل لحظيومعرفة المبالغ المستحقة.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature2.svg" alt="اداره الحجوزات">
+                                <div class="card-content">
+                                    <h5>إدارة العملاء</h5>
+                                    <p>يمكنك تتبع سجلات العملاء وتاريخهم
+                                        ، حجوزاتهم السابقة، المدفوعات، والتفضيلات الخاصة بهم</p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature4.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة الحسابات العامة</h5>
+                                    <p>يوفر موازنة عامة للحسابات مع
+                                        كشف حساب لكل عميل وصندوق ومراجعة جميع الأرصدة.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature-emp.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة الموظفين</h5>
+                                    <p>يتيح اكبر عدد من المستخدمين وتحديد
+                                        صلاحياتهم في العمل وربط كل مستخدم مع صندوق خاص به.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature3.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة المصاريف</h5>
+                                    <p>يوفر لك إدارة شاملة لمصاريف الفندق
+                                        ، وتتبع التكاليف المتعلقة بكل قسم.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature7.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة التقارير</h5>
+                                    <p>يوفر تقارير كاملة ودقيقة لدخول
+                                        الزائرين وخروجهم من الفندق .</p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature6.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>إدارة الإعدادات الشاملة</h5>
+                                    <p>يتيح إضافة الأقسام المتاحة
+                                        والحملات والكاشير والمعلومات الخاصة بالفندق.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="assets/section_two/feature5.svg" alt="اداره الحسابات">
+                                <div class="card-content">
+                                    <h5>شاشة مراقبة</h5>
+                                    <p>وجود شاشة مراقبة احترافية توضح حركات المستخدم داخل السستم وغير قابلة
+                                للحذف والتعديل.</p>
+                                </div>
+                            </div>
+                            
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience">
+            <div class="container">
+                <div class="top yy">
+                    <h1>التجربة العملية</h1>
+                    <p>إليك خطوات بسيطة لتبدأ في استخدام التطبيق لإدارة فندقك.</p>
+                </div>
+                <div class="slider-wrapper">
+                    <div class="slide-content">
+                        <div class="slide-text">
+                            <span class="slide-counter" id="slideCounter"></span>
+                            <h3 class="slide-title" id="slideTitle"></h3>
+                            <p class="slide-description" id="slideDescription"></p>
+                        </div>
+                        <div class="slide-link">
+                            <a href="#" id="slideLink" class="slidelink">معرفه المزيد </a>
+                        </div>
+                    </div>
+
+                    <div class="slide-image">
+                        <img src="" alt="صورة توضيحية" id="slideImage">
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="nextSlide"><img src="assets/section_third/right-arrow.png" alt="right arrow"></button>
+                    <button id="prevSlide"><img src="assets/section_third/left-arrow.png" alt="left arrow"></button>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="customer-reviews">
+            <div class="container">
+                <div class="top">
+                    <h1>آراء عملائنا</h1>
+                    <p>إليك ما يقوله عملاؤنا عن تجربتهم مع التطبيق</p>
+                </div>
+
+                <div class="section-cards">
+                    <div class="right">
+                        <div class="card-container">
+                            <img src="assets/section_four/qoute.png">
+                            <h4>صارت ادارة فندقي مع التطبيق سهلة واكثر كفاءة . تطبيق ممتاز جدا.</h4>
+                            <img src="assets/section_four/male-user.svg" class="user-img" alt="صورة المستخدم">
+                            <h5>احمد النعماني</h5>
+                        </div>
+                        <div class="card-container">
+                            <img src="assets/section_four/qoute.png">
+                            <h4>ساعدنا التطبيق بتظيم خدمات الغرف والحملات بسرعة وسهولة. عاشت ايدكم.</h4>
+                            <img src="assets/section_four/male-user.svg" class="user-img" alt="صورة المستخدم">
+                            <h5>ساره المحسن</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="left">
+                        <div class="card-container">
+                            <img src="assets/section_four/qoute.png">
+                            <h4>نظملنا العمل بالفندق وحسن كفاءة الموظفين . وصرنا قادرين على
+                                    تتبع الحجوزات وطلبات الزبائن بسهولة !
+                            </h4>
+                            <img src="assets/section_four/male-user.svg" class="user-img" alt="صورة المستخدم">
+                            <h5>علي حسن</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="left">
+                        <div class="card-container">
+                            <img src="assets/section_four/qoute.png">
+                            <h4 class="card-title mt-2">من خلال التطبيق حسنة من ادارة الغرف ووفر علينا الجهد والوقت
+                                    في الادخالات اليومية . تطبيق رائع جدا.
+                            </h4>
+                            <img src="assets/section_four/female-user.svg" class="user-img" alt="صورة المستخدم">
+                            <h5>سلمي عبد الرحمن</h5>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="card-container">
+                            <img src="assets/section_four/qoute.png">
+                            <h4>صارت عملياتنا اكثر سهولة وتنظيم .احسن تطبيق لادارة الفنادق
+                                غير الاسم.</h4>
+                            <img src="assets/section_four/male-user.svg" class="user-img" alt="صورة المستخدم">
+                            <h5>محمد عبد الله</h5>
+                        </div>
+                        <div class="card-container pepole">
+                            <img src="assets/section_four/all-people.png">
+                            <img src="assets/section_four/cheveron-left.png" class="cheveron-left" alt="سهم يسار">
+                            <h5 class="card-title primary">تفقد كل آراء العملاء</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <div class="container">
+                <div class="top">
+                    <h1>أسعار الإشتراك</h1>
+                    <p>اختر الإشتراك الذي يناسب احتياجات فندقك وابدأ في استخدام التطبيق</p>
+                </div>
+
+                <div class="pricing-cards">
+                    <div class="detailes-card">
+                        <div class="card-header ss">
+                            <h2>الاشتراك الأول</h2>
+                            <h2 class="flex"><span>450,000</span> <span>سنوي</span></h2>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة شاملة لحجوزات الغرف والحملات وتتبع حالة الحجز.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة الموازنة المالية والمصاريف وحسابات العملاء (تخزين معلومات العملاء).</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>تقارير شاملة للنزلاء (دخول - خروج) والمبيعات والمصاريف.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>دعم فني مباشر على مدى 12 ساعة.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة حسابات الموظفين وصلاحيتهم في العمل.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة الخدمات الإضافية للغرف (الطعام - غسيل - شراب - وغيرها).</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>دورة تدريبية للفريق أونلاين أو أوفلاين.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-checkmark.svg" alt="">
+                                    <p class="primary">اشتراك سنوي.</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <button class="btn-primary"><a href="https://hotel.iraqsapp.com/home/" target="_blank">ابدأ التجربة الآن</a></button>
+                    </div>
+                    <div class="detailes-card">
+                        <div class="card-header pricing2">
+                            <h2>الإشتراك الثاني</h2>
+                            <h2 class="flex"><span>3,750,000</span> <span>مرة واحدة</span></h2>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة شاملة لحجوزات الغرف والحملات وتتبع حالة الحجز.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة الموازنة المالية والمصاريف وحسابات العملاء (تخزين معلومات العملاء).</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>تقارير شاملة للنزلاء (دخول - خروج) والمبيعات والمصاريف.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>دعم فني مباشر على مدى 12 ساعة.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة حسابات الموظفين وصلاحيتهم في العمل.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>إدارة الخدمات الإضافية للغرف (الطعام - غسيل - شراب - وغيرها).</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>دورة تدريبية للفريق أونلاين أو أوفلاين.</p>
+                                </li>
+                                <li>
+                                    <img src="assets/section_five/small-checkmark.svg" alt="">
+                                    <p class="primary">دفع مره واحده</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <button class="btn-primary"><a href="https://hotel.iraqsapp.com/home/" target="_blank">ابدأ التجربة الآن</a></button>
+                    </div>
+                    <div class="detailes-card">
+                        <div class="card-header pricing3">
+                            <h2>الإشتراك الثالث</h2>
+                            <h2 class="whatsapp">
+                                <img src="assets/section_five/whatsapp.svg" alt="whatsapp">
+                                <span>تواصل معنا</span>
+                            </h2>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>
+                                    <img src="assets/section_five/small-check.png" alt="">
+                                    <p>جميع ميزات الإشتراك السابق.</p>
+                                </li>
+                                
+                                <li>
+                                    <img src="assets/section_five/small-checkmark.svg" alt="">
+                                    <p class="primary">تصميم خاص</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <button class="btn-primary last"><a href="https://hotel.iraqsapp.com/home/" target="_blank">ابدأ التجربة الآن</a></button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="support">
+            <div class="container">
+                <div class="content">
+                    <h1 class="section-title">ابدأ تجربة إدارة فندقك بذكاء وسهولة مع تطبيقنا المتكامل!</h1>
+                    <p  class="section-description">اكتشف كيف يمكن لتطبيقنا المتخصص في إدارة الفنادق أن يحدث فرقًا في كفاءة عملياتك
+                    اليومية!</p>
+                    <button id="startNow" class="btn-primary">
+                        <a class="white" href="https://hotel.iraqsapp.com/" target="_blank">إبدأ الآن</a>
+                    </button>
+                </div>
+            </div>
+            
+        </section>
+
+
+    </main>
+
+    <footer>
+
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-right">
+                    <div class="footer-top">
+                        <div class="logo">
+                            <img src="assets/logo.jpeg" alt="شعار التطبيق">
+                            <p>فنادق</p>
+                        </div>
+                        <div class="links">
+                            <ul>
+                                <li><a href="#advantages">المزايا</a></li>
+                                <li><a href="#pricing">الأسعار</a></li>
+                                <li><a href="#support">الدعم الفني</a></li>
+                                <li><a href="#about">عن التطبيق</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="copyright">@2025 جميع الحقوق محفوظة لشركة <span>عراق سوفت</span> </p>
+                </div>
+                <div class="footer-details">
+                    <p>من منتجات شركة</p>
+                    <img class="logo" src="assets/section_six/iraqsoft-green.png" alt="شعار شركة عراق سوفت">
+                    <div class="info">
+                        <img src="assets/section_six/email.svg" alt="ايقونة البريد الالكتروني">
+                        <p>hotel@iraq-soft.com</p>
+                    </div>
+                    <div class="info">
+                        <img src="assets/section_six/call.svg" alt="ايقونة الهاتف">
+                        <p>96407748074778+</p>
+                    </div>
+                    <div class="info">
+                        <img src="assets/section_six/gps.svg" alt="ايقونة الموقع">
+                        <p>العراق - بغداد -شارع الصناعه -مجاور الجامعة التكنولوجية-شارع معهد مرجان</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

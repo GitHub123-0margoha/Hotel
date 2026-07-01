@@ -1,0 +1,30 @@
+<svg width="125" height="125" viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 124.451 62.2253)" fill="#F4F4F4"/>
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 90.51 28.2842)" fill="#F4F4F4"/>
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 56.5693 62.2253)" fill="#F4F4F4"/>
+  <g filter="url(#filter0_d_2642_7557)">
+    <!-- Employees Icon -->
+    <!-- Center Figure -->
+    <circle cx="62" cy="50" r="6" fill="#03AED2"/>
+    <path d="M56 68C56 63.5817 59.5817 60 64 60C68.4183 60 72 63.5817 72 68" stroke="#03AED2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Left Figure -->
+    <circle cx="48" cy="58" r="5" fill="#03AED2"/>
+    <path d="M42 72C42 68.6863 44.6863 66 48 66C51.3137 66 54 68.6863 54 72" stroke="#03AED2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Right Figure -->
+    <circle cx="76" cy="58" r="5" fill="#03AED2"/>
+    <path d="M70 72C70 68.6863 72.6863 66 76 66C79.3137 66 82 68.6863 82 72" stroke="#03AED2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <defs>
+    <filter id="filter0_d_2642_7557" x="30" y="34" width="64" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2642_7557"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2642_7557" result="shape"/>
+    </filter>
+  </defs>
+</svg>

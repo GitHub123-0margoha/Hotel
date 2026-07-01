@@ -1,0 +1,26 @@
+<svg width="125" height="125" viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 124.451 62.2253)" fill="#F4F4F4"/>
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 90.5101 28.2842)" fill="#F4F4F4"/>
+  <rect width="40" height="40" rx="4" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 56.5693 62.2253)" fill="#F4F4F4"/>
+  <g filter="url(#filter0_d_2642_7530)">
+    <!-- Document Shape -->
+    <rect x="48" y="45" width="30" height="35" rx="2" stroke="#03AED2" stroke-width="3" fill="none"/>
+    <!-- Bar Chart Inside Document -->
+    <rect x="54" y="57" width="4" height="10" fill="#03AED2"/>
+    <rect x="62" y="54" width="4" height="13" fill="#03AED2"/>
+    <rect x="70" y="51" width="4" height="16" fill="#03AED2"/>
+    <!-- Header Line Inside Document -->
+    <line x1="51" y1="49" x2="71" y2="49" stroke="#03AED2" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="filter0_d_2642_7530" x="30" y="34" width="64" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2642_7530"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2642_7530" result="shape"/>
+    </filter>
+  </defs>
+</svg>
